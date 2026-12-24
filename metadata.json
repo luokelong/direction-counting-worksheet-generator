@@ -1,0 +1,6 @@
+{
+  "name": "Direction Counting Worksheet Generator",
+  "description": "Create custom printable direction-counting worksheets with vector illustrations, selectable grid sizes, multi-page packs, and answer keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
